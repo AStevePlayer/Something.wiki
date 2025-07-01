@@ -20,4 +20,4 @@ List:
 
 Image:
 ![Image](https://github.com/neonetizen/Factory-4.0-Guide/raw/main/images/1-Training-Factory-40.png)
-![Image](system_overview.png)
+![Image](https://github.com/AStevePlayer/Something/blob/main/system_overview.png?raw=true)
